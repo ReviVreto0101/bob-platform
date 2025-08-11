@@ -1,0 +1,142 @@
+body {
+    background-color: #f8f9fa;
+}
+.navbar-custom {
+    background-color: transparent;
+}
+.navbar-custom .navbar-brand {
+    color: #fff;
+}
+.navbar-custom .navbar-nav .nav-link {
+    color: #fff;
+}
+.navbar-custom .navbar-toggler {
+    border-color: #fff;
+}
+.navbar-custom .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba%28255, 255, 255, 1%29' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+.custom-weather {
+    display: flex;
+    align-items: center;
+    color: #fff;
+}
+.custom-weather span {
+    margin-left: 8px;
+}
+.main-content {
+    background: #fff;
+    border-radius:4px;
+    width: 95%;
+    padding-bottom: 100px;
+}
+.card {
+    border: 0px;
+}
+.promo-section {
+    background-color: #00a4cc;
+    color: white;
+    border-radius: 15px;
+}
+
+.footer {
+    background-color: #f8f9fa;
+    padding: 40px 0;
+}
+.footer .footer-logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+.footer .footer-links a {
+    color: #333;
+    text-decoration: none;
+    margin-right: 20px;
+}
+.footer .footer-links a:hover {
+    text-decoration: underline;
+}
+.footer .social-icons a {
+    color: #333;
+    margin-right: 15px;
+    font-size: 18px;
+}
+.search-filter {
+    background:#FCC11A;
+    padding: 4px;
+    border-radius: 8px; 
+    position: relative;
+    top: -20px;
+}
+.search-section-space {
+    gap: 5px;
+}
+.suggestion-buttons {
+    gap: 3px;
+}
+.suggestion-buttons button {
+    border-radius: 45px !important;
+    border: 1px solid #00000014;
+    color: #1A202C;
+}
+.suggestion-buttons button:hover {
+    background:#fff;
+    color: #1294F2;
+    border: 1px solid #1294F2;
+}
+.suggestion-buttons button.active {
+    border: 1px solid #1294F2;
+    color: #1294F2;
+    background: #fff;
+}
+section.header-section {
+    padding-bottom: 100px;
+    background-image: url('/background.jpeg'); 
+    background-size: cover;
+}
+.banner-description {
+    padding: 50px 0px;
+}
+section.suggestion-section.container-fluid {
+    margin-top: -85px;
+    background: #fff;
+    border-radius: 4px;
+    width: 95%;
+}
+.container.suggestion-div-top {
+    padding-top: 60px;
+}
+.show-more-button {
+    background: #fff;
+    color: #1A202C;
+    border: 1px solid #00000026;
+    border-radius: 25px;
+    padding: 10px 20px;
+}
+.price-item-section {
+    padding: 20px 0px;
+}
+.price-item-section a {
+    background: #fff;
+    color: #1A202C;
+    border-radius: 8px;
+    border: 1px solid #1A202C;
+}
+.price-item-section p {
+    margin: 0px;
+}
+.header-section-menu {
+    width: 95%;
+}
+.login-header-button {
+    background:#13BADF;
+    border: 0px;
+    border-radius: 10px;
+}
+.language-dropdown>button {
+    background: #fff !important;
+    border-radius: 25px;
+    border: 0;
+}
+section.header-section {
+    background: url('/public/assets/images/background.jpeg');
+}

@@ -1,0 +1,41 @@
+.badge--pending,
+.badge--warning,
+.badge--success,
+.badge--primary,
+.badge--danger,
+.badge--dark {
+    border-radius: 3px;
+    padding: 6px 15px;
+    position: relative;
+    -webkit-border-radius: 3px;
+    -moz-border-radius: 3px;
+    -ms-border-radius: 3px;
+    -o-border-radius: 3px;
+}
+
+.badge--success {
+  background-color: rgba(40, 199, 111, 0.1);
+  color: #138d49;
+}
+
+.badge--danger {
+  background-color: rgb(234 84 85 / 16%);
+  color: #811718;
+}
+
+.badge--primary {
+  background-color: rgba(115, 103, 240, 0.1);
+  color: var(--primary);
+}
+
+.badge--dark {
+  background-color: rgba(0, 0, 0, 0.1);
+  color: #000000;
+}
+
+.badge--pending{
+  background-color: orange;
+  color: white;
+
+
+}

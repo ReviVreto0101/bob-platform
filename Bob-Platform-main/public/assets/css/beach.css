@@ -1,0 +1,452 @@
+.section-beach-sidebar .beach-sidebar-header {
+    margin-bottom: 20px;
+}
+
+.beach-sidebar-header img {
+    width: 34px;
+    max-width: 100%;
+    height: 34px;
+}
+
+.beach-sidebar-header h1 {
+    color: #1A202C;
+    font-size: 22px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: normal;
+}
+
+
+
+.beach-sidebar-left .form-group input[type="text"] {
+    width: 266px;
+    height: 55px;
+    padding: 5px 32px 5px 20px;
+    border: 1px solid #dcdcdc;
+    border-radius: 10px;
+    line-height: normal;
+}
+
+.beach-sidebar-left .form-group input[type="text"] {
+    padding: 5px 32px 5px 44px;
+}
+
+.beach-sidebar-left .beach-sidebar-choose input[type="text"] {
+    width: 456px;
+    padding: 5px 22px 5px 45px;
+}
+
+.beach-sidebar-left .beach-sidebar-choose.small-width input[type="text"] {
+    width: 156px;
+    padding: 5px 22px 5px 45px;
+}
+
+.beach-sidebar-left .form-group img {
+    width: 25px;
+    height: 23px;
+    max-width: 100%;
+    top: 25%;
+    left: 13px;
+
+}
+
+.beach-sidebar-reservation button {
+    width: 170px;
+    height: 54px;
+    border-radius: 10px;
+    border: 0.958px solid rgba(0, 0, 0, 0.15);
+    opacity: 0.2;
+    background: #13BADF;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 150%
+}
+
+.beach-sidebar-reservation button.reserved {
+    opacity: 1;
+    background: #13BADF;
+    color: #fff;
+}
+
+.section-umbrella-reservation {
+    background-image: url(/assets/images/banner_beach.png);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    height: 100%;
+}
+
+.umbrella-select {
+    padding: 0 47px !important;
+}
+
+.section-umbrella-reservation .zone-umbrella {
+    overflow: hidden;
+    max-width: 100%;
+    display: flex;
+}
+
+.zone-umbrella {
+    transform-origin: center;
+    transition: transform 0.3s ease;
+    cursor: grab;
+}
+
+.zoom-controls {
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    display: flex;
+    gap: 10px;
+}
+
+.zoom-controls button {
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.zone-umbrella {
+    padding-left: 17px;
+}
+
+.zone-umbrella .zone-manual {
+    margin: 200px 30px 70px;
+}
+
+.zone-manual .umbrella-row {
+    display: flex;
+}
+
+.umbrella-row .box-umbrella img {
+    width: 45px;
+    height: 45px;
+}
+
+.box-umbrella {
+    background-color: white;
+    width: 75px;
+    height: auto;
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px;
+    margin: 6px;
+    box-shadow: 0px 3.272px 3.272px 0px rgba(0, 0, 0, 0.06);
+    position: relative;
+    text-align: center;
+    cursor: pointer;
+}
+
+.id_umbrella p {
+    font-weight: 700;
+    font-size: 10px;
+    margin: 0;
+    color: #000;
+    line-height: normal;
+}
+
+.status_umbrella p {
+    margin: 0;
+    font-size: 10px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+}
+
+
+
+
+
+
+
+/* Styles for the side modal */
+.side-modal {
+    position: fixed;
+    top: 0;
+    right: -520px;
+    width: 446px;
+    height: 100%;
+    background-color: white;
+    box-shadow: -8px 18px 20.9px 0px rgba(0, 0, 0, 0.01);
+    transition: right 0.3s ease-in-out;
+    z-index: 9999;
+    overflow-y: auto;
+    padding-top: 72px;
+    padding-bottom: 240px;
+}
+
+.side-modal.open {
+    right: 0;
+    /* Show when open */
+}
+
+.side-modal-header {
+    margin-left: 32px;
+    margin-right: 32px;
+}
+
+.side-modal-header h2 {
+    color: #1A202C;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal
+}
+
+.side-modal-header p>.umbrella-number {
+    color: #1A202C;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: normal
+}
+
+.side-modal-header .non-refundable {
+    display: flex;
+    align-items: center;
+    color: #FFA722;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 150%;
+}
+
+.side-modal-header .non-refundable-message {
+    color: #1A202C;
+    font-size: 13px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.side-modal-body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin-left: 32px;
+    margin-right: 32px;
+}
+
+.beach-items {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    border-radius: 7px;
+    border: 1px solid #EEE;
+    background: #F5F5F5;
+    width: 366px;
+    padding: 20px 19px
+}
+
+.beach-items img {
+    width: 27px;
+    height: 26px;
+    margin-right: 20px;
+}
+
+.beach-items .beach-item {
+    display: flex;
+    align-items: center;
+    gap: 160px;
+}
+
+.beach-items .beach-item p {
+    color: #1A202C;
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: normal;
+}
+
+
+.beach-items .beach-item span {
+    color: #1A202C;
+    font-size: 17px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+.beach-info p {
+    font-size: 13px;
+    font-weight: 300;
+    line-height: normal;
+}
+
+.beach-info {
+    display: flex;
+    align-items: center;
+    width: 366px;
+    justify-content: flex-end
+}
+
+.cost-summary {
+    width: 372px;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 270px;
+}
+
+.cost-summary p {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  
+}
+
+.side-modal-footer {
+    margin-left: 32px;
+    margin-right: 32px;
+}
+
+.side-modal-footer button {
+    width: 363px;
+    height: 67px;
+    padding: 5px 16px 5px 20px;
+    border-radius: 10px;
+    background: #072F54;
+    font-size: 17px;
+    font-weight: 500;
+    line-height: normal;
+
+}
+
+.side-modal-close {
+    cursor: pointer;
+    color: white;
+    width: 40px;
+    height: 40px;
+    background: #072F54;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+}
+
+
+/*Style Form Rezervation*/
+.complete-reservation-form {
+    margin-top: 18px;
+
+}
+
+.card-header .card-heading {
+    font-size: 18px;
+    font-style: normal;
+    line-height: normal;
+    text-transform: uppercase;
+}
+.complete-personal-details  .card label {
+    color: #000;
+    font-size: 14px;
+    font-family: 'Kanit';
+    font-weight: 300;
+    line-height: normal;
+}
+
+
+
+.complete-personal-details .card input[type=text],
+.complete-personal-details .card input[type=tel],
+.complete-personal-details .card input[type=email],
+.complete-personal-details .card input[type=time] {
+    height: 60px;
+    border-radius: 10px;
+    border: 1px solid #000;
+    opacity: 0.3;
+}
+
+.complete-personal-details  .card input::placeholder {
+    color: #000;
+    font-family: 'Kanit';
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 119%;
+
+}
+
+.card-body .card-payment-option   {
+    border: 1px solid #ededed;
+    padding: 16px;
+    border-radius: 10px;
+    width: 100%;
+    height: 67px;
+}
+.card-payment-images .card-payment-visa{
+    width: 43px;
+    height: 25px;
+}
+
+.card-payment-images .card-payment-master{
+    width: 36px;
+    height: 25px;
+}
+
+.confirm-reservation button {
+    width: 100%;
+    height: 64px;
+    border-radius: 4px;
+    background: #13BADF;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 101.5%;
+    text-transform: uppercase;
+    opacity: 0.99;
+}
+
+
+.text-confirmation > p{
+    opacity: 0.5;
+    color: #000;
+    font-size: 12px;
+    font-family: "Kanit";
+    font-style: normal;
+    line-height: normal;
+
+}
+
+.text-confirmation span {
+    text-decoration-line: underline;
+
+}
+
+
+
+/*Style summery summary-umbrella */
+
+.summary-umbrella {
+    background: #F9F9F9;
+    padding-top: 5px;
+    padding-bottom: 20px;
+}
+
+.summary-umbrella button {
+    background-color: #F9F9F9;
+}
+
+@media screen and (max-width:600px) {
+    .umbrella-select {
+        padding: 0 !important;
+    }
+
+    .beach-sidebar-left {
+        flex-direction: column;
+    }
+
+    .beach-sidebar-header h1 {
+        font-size: 14px;
+        font-weight: 700;
+        margin: 0;
+    }
+
+    .beach-sidebar-left .form-group input[type="text"] {
+        padding: 5px 24px 5px 44px;
+        font-size: 14px;
+        width: 88%;
+    }
+}
